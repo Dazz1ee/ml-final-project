@@ -1,0 +1,67 @@
+{
+ "version": "antifraud-2026.11.1",
+ "splits": {
+  "train": {
+   "rows": 113219,
+   "labeled": 113219,
+   "immature_excluded": 0,
+   "fraud": 568
+  },
+  "valid_a": {
+   "rows": 26777,
+   "labeled": 26777,
+   "immature_excluded": 0,
+   "fraud": 137
+  },
+  "valid_b": {
+   "rows": 26571,
+   "labeled": 26571,
+   "immature_excluded": 0,
+   "fraud": 136
+  },
+  "test": {
+   "rows": 59269,
+   "labeled": 59269,
+   "immature_excluded": 0,
+   "fraud": 265
+  },
+  "replay": {
+   "rows": 91440,
+   "labeled": 44717,
+   "immature_excluded": 46723,
+   "fraud": 198
+  }
+ },
+ "valid_a": {
+  "rule": {
+   "cost": 887350,
+   "fn": 104,
+   "fp": 369,
+   "flagged": 402,
+   "n_fraud": 137,
+   "recall": 0.2409,
+   "threshold": 0.062815,
+   "check_share": 0.015
+  },
+  "logreg": {
+   "cost": 854750,
+   "fn": 100,
+   "fp": 365,
+   "flagged": 402,
+   "n_fraud": 137,
+   "recall": 0.2701,
+   "threshold": 0.063863,
+   "check_share": 0.015
+  },
+  "hgb": {
+   "cost": 740650,
+   "fn": 86,
+   "fp": 351,
+   "flagged": 402,
+   "n_fraud": 137,
+   "recall": 0.3723,
+   "threshold": 0.063755,
+   "check_share": 0.015
+  }
+ }
+}

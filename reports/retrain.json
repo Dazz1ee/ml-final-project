@@ -1,0 +1,25 @@
+{
+ "trigger": "расписание: начало месяца; источник зрелых меток — подтверждения проверок с окном 7 дней",
+ "trained_on": "дни 1-20 (train + valid_a), метки зрелые",
+ "current": {
+  "version": "antifraud-2026.11.1",
+  "cost": 1870900,
+  "recall": 0.166,
+  "ece": 0.00029
+ },
+ "candidate": {
+  "version": "antifraud-2026.11.1-r1",
+  "cost": 1793850,
+  "recall": 0.2075,
+  "ece": 0.00057,
+  "check_share": 0.0137
+ },
+ "checks": {
+  "cost_not_worse": true,
+  "check_share_within_budget": true,
+  "calibration_not_worse": true
+ },
+ "decision": "promote",
+ "responsible": "дежурный ML-инженер по журналу решения",
+ "rollback_path": "artifacts/bundle_prev.joblib — предыдущий комплект, возврат одной командой копирования"
+}

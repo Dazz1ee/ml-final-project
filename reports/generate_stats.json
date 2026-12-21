@@ -1,0 +1,11 @@
+{
+ "n_orders": 290235,
+ "n_month1": 198795,
+ "n_users": 42859,
+ "intercept": -12.053779,
+ "rate_train": 0.00502,
+ "rate_month1": 0.00484,
+ "rate_replay": 0.00456,
+ "late_events_share": 0.02,
+ "seed": 2026
+}

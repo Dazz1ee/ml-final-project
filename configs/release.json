@@ -1,0 +1,23 @@
+{
+  "shadow_fraction": 0.1,
+  "canary_share": 0.05,
+  "window_requests": 15000,
+  "min_version_requests": 600,
+  "error_rate_limit": 0.01,
+  "error_windows_required": 2,
+  "p95_ms_limit": 100,
+  "canary_hold_windows": 2,
+  "incident": {
+    "contract_break_share": 0.3,
+    "v2_error_share_after_bug": 0.2,
+    "composition_shift_new_share": 0.6,
+    "device_shift_add": 0.15
+  },
+  "monitor": {
+    "psi_warn": 0.08,
+    "missing_feature_alert": 0.02,
+    "ref_sample": 20000
+  },
+  "fallback_rule": {"amount_min_rub": 20000, "age_max_days": 7},
+  "queue_limit": 64
+}

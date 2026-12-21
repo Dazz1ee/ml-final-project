@@ -1,0 +1,86 @@
+{
+ "version": "antifraud-2026.11.1-r1",
+ "created_utc": "2026-12-21T11:13:13+00:00",
+ "chosen_model": "hgb (retrain, train+valid_a)",
+ "threshold": 0.06866,
+ "check_budget_share": 0.015,
+ "splits": {
+  "train": {
+   "rows": 113219,
+   "labeled": 113219,
+   "immature_excluded": 0,
+   "fraud": 568
+  },
+  "valid_a": {
+   "rows": 26777,
+   "labeled": 26777,
+   "immature_excluded": 0,
+   "fraud": 137
+  },
+  "valid_b": {
+   "rows": 26571,
+   "labeled": 26571,
+   "immature_excluded": 0,
+   "fraud": 136
+  },
+  "test": {
+   "rows": 59269,
+   "labeled": 59269,
+   "immature_excluded": 0,
+   "fraud": 265
+  },
+  "replay": {
+   "rows": 91440,
+   "labeled": 44717,
+   "immature_excluded": 46723,
+   "fraud": 198
+  }
+ },
+ "valid_a": {
+  "rule": {
+   "cost": 887350,
+   "fn": 104,
+   "fp": 369,
+   "flagged": 402,
+   "n_fraud": 137,
+   "recall": 0.2409,
+   "threshold": 0.062815,
+   "check_share": 0.015
+  },
+  "logreg": {
+   "cost": 854750,
+   "fn": 100,
+   "fp": 365,
+   "flagged": 402,
+   "n_fraud": 137,
+   "recall": 0.2701,
+   "threshold": 0.063863,
+   "check_share": 0.015
+  },
+  "hgb": {
+   "cost": 740650,
+   "fn": 86,
+   "fp": 351,
+   "flagged": 402,
+   "n_fraud": 137,
+   "recall": 0.3723,
+   "threshold": 0.063755,
+   "check_share": 0.015
+  }
+ },
+ "feature_order": [
+  "log_amount",
+  "account_age_days",
+  "orders_1h",
+  "device_risk",
+  "is_card",
+  "is_sbp",
+  "is_cod"
+ ],
+ "label_delay_days": 7,
+ "data_sha256": "2828769ce0ce33dda6f49d45a8daf985b1da615d570dfc7d02faf4b3829d657a",
+ "train_config_sha256": "a91c6e484b2ccda22428d42230eda591d53828abedd8f081384d8dce5ab56620",
+ "code_hash": "cf29320176ffcf2f",
+ "seed": 2026,
+ "sklearn_note": "версии зависимостей в requirements.txt"
+}

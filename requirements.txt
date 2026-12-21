@@ -1,0 +1,9 @@
+fastapi==0.162.0
+starlette==1.7.0
+httpx==0.28.1
+pydantic==2.14.1
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.2.6
+pytest==9.1.1
+uvicorn==0.58.0

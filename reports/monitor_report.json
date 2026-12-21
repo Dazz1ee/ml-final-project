@@ -1,0 +1,154 @@
+{
+ "immediate_signals": [
+  {
+   "window": 2,
+   "signals": [
+    "data_quality_missing_feature",
+    "psi_drift_composition"
+   ],
+   "observations_v2": 658,
+   "action": "hold"
+  },
+  {
+   "window": 3,
+   "signals": [
+    "v2_error_rate",
+    "psi_drift_composition"
+   ],
+   "observations_v2": 780,
+   "action": "hold"
+  },
+  {
+   "window": 4,
+   "signals": [
+    "v2_error_rate",
+    "psi_drift_composition"
+   ],
+   "observations_v2": 646,
+   "action": "rollback"
+  },
+  {
+   "window": 5,
+   "signals": [
+    "psi_drift_composition"
+   ],
+   "observations_v2": 0,
+   "action": "recovery_confirmed"
+  },
+  {
+   "window": 6,
+   "signals": [
+    "psi_drift_composition"
+   ],
+   "observations_v2": 0,
+   "action": "continue"
+  }
+ ],
+ "note_first": "сначала исключена ошибка данных (окно 2: 30% запросов без device_risk), затем технический сбой v2 (окна 3-4) -> автооткат; PSI-сдвиг состава зафиксирован отдельно и падением качества не объявлялся",
+ "delayed_quality": {
+  "label_delay_days": 7,
+  "cohorts": [
+   {
+    "day": 31,
+    "n": 6610,
+    "ready": 6610,
+    "label_known_share": 1.0,
+    "fraud": 31,
+    "recall_applied": 0.2581
+   },
+   {
+    "day": 32,
+    "n": 6201,
+    "ready": 6201,
+    "label_known_share": 1.0,
+    "fraud": 17,
+    "recall_applied": 0.1765
+   },
+   {
+    "day": 33,
+    "n": 6319,
+    "ready": 6319,
+    "label_known_share": 1.0,
+    "fraud": 30,
+    "recall_applied": 0.0667
+   },
+   {
+    "day": 34,
+    "n": 6496,
+    "ready": 6496,
+    "label_known_share": 1.0,
+    "fraud": 40,
+    "recall_applied": 0.15
+   },
+   {
+    "day": 35,
+    "n": 6206,
+    "ready": 6206,
+    "label_known_share": 1.0,
+    "fraud": 23,
+    "recall_applied": 0.1304
+   },
+   {
+    "day": 36,
+    "n": 6406,
+    "ready": 6406,
+    "label_known_share": 1.0,
+    "fraud": 33,
+    "recall_applied": 0.2727
+   },
+   {
+    "day": 37,
+    "n": 6479,
+    "ready": 6479,
+    "label_known_share": 1.0,
+    "fraud": 24,
+    "recall_applied": 0.2917
+   },
+   {
+    "day": 38,
+    "n": 6555,
+    "ready": 6554,
+    "label_known_share": 0.0
+   },
+   {
+    "day": 39,
+    "n": 6345,
+    "ready": 0,
+    "label_known_share": 0.0
+   },
+   {
+    "day": 40,
+    "n": 6770,
+    "ready": 0,
+    "label_known_share": 0.0
+   },
+   {
+    "day": 41,
+    "n": 7130,
+    "ready": 0,
+    "label_known_share": 0.0
+   },
+   {
+    "day": 42,
+    "n": 6578,
+    "ready": 0,
+    "label_known_share": 0.0
+   },
+   {
+    "day": 43,
+    "n": 6855,
+    "ready": 0,
+    "label_known_share": 0.0
+   },
+   {
+    "day": 44,
+    "n": 6490,
+    "ready": 0,
+    "label_known_share": 0.0
+   }
+  ],
+  "ready_share": 0.571,
+  "note": "качество считается только по зрелым когортам; для дней ближе к концу потока метки ещё не поспели, доли готовности сохранены"
+ },
+ "verification_bias_note": "метки приходят в первую очередь по проверенным заказам, поэтому полнота по непроверенным оценивается смещённо; коррекция — выборочный аудит доли пропущенных заказов отдельным отчётом, в симуляции метки раскрыты всем заказам"
+}

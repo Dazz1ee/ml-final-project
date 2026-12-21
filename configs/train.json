@@ -1,0 +1,26 @@
+{
+  "splits_days": {
+    "train": [1, 17],
+    "valid_a": [17, 20],
+    "valid_b": [20, 23],
+    "test": [23, 31],
+    "replay": [31, 45]
+  },
+  "ladder": {
+    "rule": {"score_device_w": 0.6, "score_orders_w": 0.1},
+    "logreg": {"C": 1.0, "max_iter": 300},
+    "hgb": {"max_iter": 400, "learning_rate": 0.1, "max_depth": 6, "l2": 0.5}
+  },
+  "check_budget_share": 0.015,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 2026,
+  "calibration_bins": 10,
+  "slices": [
+    {"name": "new_accounts", "column": "account_age_days", "kind": "lt", "value": 30},
+    {"name": "large_amount", "column": "amount_rub", "kind": "gt_quantile_train", "value": 0.9},
+    {"name": "cash_on_delivery", "column": "payment_method", "kind": "eq", "value": "cod"}
+  ],
+  "cost_fn_rub": 8000,
+  "cost_fp_rub": 150,
+  "random_state": 2026
+}

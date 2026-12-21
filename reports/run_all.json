@@ -1,0 +1,46 @@
+{
+ "generated": {
+  "n_orders": 290235,
+  "n_month1": 198795,
+  "n_users": 42859,
+  "intercept": -12.053779,
+  "rate_train": 0.00502,
+  "rate_month1": 0.00484,
+  "rate_replay": 0.00456,
+  "late_events_share": 0.02,
+  "seed": 2026
+ },
+ "version": "antifraud-2026.11.1",
+ "chosen_model": "hgb",
+ "test_cost_model": 1870900,
+ "test_recall_model": 0.166,
+ "rollback_window": 4,
+ "retrain_decision": "promote",
+ "total_seconds": 168.9,
+ "steps": [
+  {
+   "step": "train",
+   "seconds": 1.6
+  },
+  {
+   "step": "evaluate",
+   "seconds": 23.1
+  },
+  {
+   "step": "benchmark",
+   "seconds": 4.4
+  },
+  {
+   "step": "replay",
+   "seconds": 137.8
+  },
+  {
+   "step": "monitor",
+   "seconds": 0.5
+  },
+  {
+   "step": "retrain",
+   "seconds": 1.5
+  }
+ ]
+}
